@@ -170,8 +170,8 @@ scanning 6 accounts · 142 identities
           <li class="project-row">
             <span class="project-num">04</span>
             <div class="project-main">
-              <h3>SSOtrace <span class="project-tags">Go · SAML · CLI</span></h3>
-              <p>Offline CLI that diagnoses failed SSO logins from a browser HAR file (audience/ACS mismatches, clock skew, expired certs, bad signatures, IdP errors) and redacts tokens so the capture is safe to share. SAML 2.0 today; OAuth/OIDC checks in progress.</p>
+              <h3>SSOtrace <span class="project-tags">Go · SAML · OIDC · CLI</span></h3>
+              <p>Offline, single-binary CLI that diagnoses failed SAML 2.0 and OAuth/OIDC logins from a browser HAR file (audience and redirect URI mismatches, clock skew, rotated certs and keys, bad signatures, state/nonce mismatches, vendor error codes for Entra ID, Okta, and more), then redacts it fail-closed so it's safe to share. Also ships as a GitHub Action that blocks PRs containing HAR files with live secrets.</p>
             </div>
             <a class="view-link" href="https://github.com/Josperdo/ssotrace" target="_blank" rel="noopener">view →</a>
           </li>
