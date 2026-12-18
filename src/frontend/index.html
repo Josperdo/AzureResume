@@ -101,9 +101,9 @@ scanning 6 accounts · 142 identities
             <span class="dates">Oct 2023 – Present</span>
           </div>
           <ul>
-            <li>Streamline SOC 2 audit preparation by designing alert filtering and reporting workflows that simplify control scope validation; coordinate evidence collection across SOC 2, HIPAA, FedRAMP, and CMMC.</li>
+            <li>Streamlined SOC 2 audit preparation by designing alert filtering and reporting workflows that simplify control scope validation; coordinate evidence collection across SOC 2, HIPAA, FedRAMP, and CMMC.</li>
             <li>Map controls to compliance requirements and document findings; validate vendor-managed and third-party system configurations before production, identifying control gaps.</li>
-            <li>Evaluate proposed tools, integrations, and software against stakeholder security requirements, weighing security posture, cost, and compatibility to inform implementation decisions.</li>
+            <li>Evaluate proposed tools and integrations against stakeholder security requirements, cost, and compatibility.</li>
             <li>Partner with engineering and operations to prioritize and remediate findings against risk and deadlines.</li>
           </ul>
         </article>
@@ -114,7 +114,7 @@ scanning 6 accounts · 142 identities
             <span class="dates">Dec 2024 – Present</span>
           </div>
           <ul>
-            <li>Configure Entra ID access policies, MFA, and Privileged Identity Management (PIM) controls enforcing least privilege across multi-tenant client environments to enable secure cloud deployments.</li>
+            <li>Configure Microsoft Entra ID authentication (MFA) and authorization (PIM, RBAC) controls enforcing least privilege across multi-tenant client environments to enable secure cloud deployments.</li>
             <li>Deploy and configure Azure resources and security controls using Microsoft Sentinel (SIEM) and identity platforms for threat detection and incident response.</li>
             <li>Assess security posture of cloud applications, integrations, and APIs pre-deployment; identify vulnerabilities, access provisioning issues, and compliance gaps and recommend remediation.</li>
           </ul>
@@ -126,7 +126,7 @@ scanning 6 accounts · 142 identities
             <span class="dates">Apr 2021 – Oct 2023</span>
           </div>
           <ul>
-            <li>Administered Azure AD (Entra ID) user provisioning, access policies, and identity lifecycle management for 100+ users in a Microsoft 365 environment; supported SSO.</li>
+            <li>Administered Azure Active Directory (Entra ID) user provisioning, access policies, and identity lifecycle management for 100+ users in a Microsoft 365 environment; supported SSO.</li>
             <li>Enforced least-privilege and conditional access policies protecting sensitive data and competition platforms.</li>
             <li>Resolved access, infrastructure, and compliance tickets with high satisfaction scores; diagnosed complex infrastructure and application issues to improve system stability.</li>
           </ul>
@@ -143,6 +143,15 @@ scanning 6 accounts · 142 identities
           <li class="project-row">
             <span class="project-num">01</span>
             <div class="project-main">
+              <h3>Acheron: Entra ID Attack Path Visualizer <span class="project-tags">Python · FastAPI · React · Graph API · LLM</span></h3>
+              <p>Read-only, BloodHound-style graph of Entra ID identities, service principals, and AI agents showing privilege-escalation paths; risk scoring, plain-English queries (optional Ollama/Anthropic LLM over pseudonymized data), and review-only PowerShell/Terraform fixes.</p>
+            </div>
+            <a class="view-link" href="https://github.com/Josperdo/acheron" target="_blank" rel="noopener">view →</a>
+          </li>
+
+          <li class="project-row">
+            <span class="project-num">02</span>
+            <div class="project-main">
               <h3>SSOtrace <span class="project-tags">Go · SAML · OIDC · CLI</span></h3>
               <p>Offline Go CLI diagnosing failed SAML 2.0 SSO logins from browser HAR captures (audience/ACS mismatches, clock skew, certificate and signature errors, IdP error codes); flags OAuth 2.0/OIDC redirect loops and redacts captures fail-closed for safe sharing.</p>
             </div>
@@ -150,7 +159,16 @@ scanning 6 accounts · 142 identities
           </li>
 
           <li class="project-row">
-            <span class="project-num">02</span>
+            <span class="project-num">03</span>
+            <div class="project-main">
+              <h3>Cloud Security Operations Lab Infrastructure <span class="project-tags">Azure · AWS · Terraform · KQL</span></h3>
+              <p>Terraform-deployed multi-cloud SOC lab (Azure Sentinel; AWS GuardDuty, CloudTrail, CloudWatch) with 23 MITRE ATT&amp;CK-mapped detections in KQL and CloudWatch, including CIS AWS Benchmark controls; KMS-encrypted SNS/EventBridge alerting, live attack-simulation testing, and checkov/tfsec policy-as-code in GitHub Actions CI.</p>
+            </div>
+            <a class="view-link" href="https://github.com/Josperdo/cloud-soc-terraform" target="_blank" rel="noopener">view →</a>
+          </li>
+
+          <li class="project-row">
+            <span class="project-num">04</span>
             <div class="project-main">
               <h3>Entra ID Audit Tool <span class="project-tags">PowerShell · Microsoft Graph · Entra ID</span></h3>
               <p>Automated Entra ID governance auditing via Microsoft Graph covering identity/access risk checks with a self-contained dashboard.</p>
@@ -159,16 +177,7 @@ scanning 6 accounts · 142 identities
           </li>
 
           <li class="project-row">
-            <span class="project-num">03</span>
-            <div class="project-main">
-              <h3>Cloud Security Operations Lab Infrastructure <span class="project-tags">Azure · AWS · Terraform</span></h3>
-              <p>Terraform IaC template for a multi-cloud SOC lab (Azure, AWS) with automated security controls, cloud-native SIEM, monitoring pipelines, and detection rules.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/cloud-soc-terraform" target="_blank" rel="noopener">view →</a>
-          </li>
-
-          <li class="project-row">
-            <span class="project-num">04</span>
+            <span class="project-num">05</span>
             <div class="project-main">
               <h3>Blue Team Detection Lab <span class="project-tags">Docker · ELK · Detection Engineering</span></h3>
               <p>Docker-based SOC lab for detection engineering: mock log generation, attack simulation, and prebuilt KQL/SPL/PromQL detection queries mapped to MITRE ATT&amp;CK.</p>
@@ -177,21 +186,12 @@ scanning 6 accounts · 142 identities
           </li>
 
           <li class="project-row">
-            <span class="project-num">05</span>
+            <span class="project-num">06</span>
             <div class="project-main">
               <h3>Cloud Resume (this site) <span class="project-tags">Bicep · Azure Functions · Cosmos DB</span></h3>
               <p>Serverless Azure architecture: Python Functions API, Cosmos DB, Bicep IaC, GitHub Actions CI/CD, custom domain.</p>
             </div>
             <a class="view-link" href="https://github.com/Josperdo/AzureResume" target="_blank" rel="noopener">view →</a>
-          </li>
-
-          <li class="project-row">
-            <span class="project-num">06</span>
-            <div class="project-main">
-              <h3>Network Change Detection Tool <span class="project-tags">Python · Flask</span></h3>
-              <p>Web-based nmap scan-diffing tool: detects new/changed hosts, ports, and service versions against a saved baseline, with plain-English risk hints for each change.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/scanlyne" target="_blank" rel="noopener">view →</a>
           </li>
         </ol>
       </section>
