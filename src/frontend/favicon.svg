@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#0a0a0b"/>
-  <text x="16" y="22" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#4ec9b0">~/</text>
+  <rect width="32" height="32" rx="6" fill="#16150f"/>
+  <text x="14" y="24" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#f1ede4">J</text>
+  <circle cx="24" cy="23" r="3" fill="#d9381e"/>
 </svg>

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>John Sperry — Azure Cloud Security &amp; Identity Engineer</title>
   <meta name="description" content="John Sperry — Azure cloud security and identity engineer hardening Entra ID, Azure RBAC, and Sentinel with Terraform IaC, built for least privilege." />
+  <meta name="theme-color" content="#f1ede4" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <meta property="og:type" content="website" />
@@ -14,317 +15,303 @@
   <meta name="twitter:title" content="John Sperry — Azure Cloud Security &amp; Identity Engineer" />
   <meta name="twitter:description" content="Azure cloud security and identity engineer hardening Entra ID, Azure RBAC, and Sentinel with Terraform IaC, built for least privilege." />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-row">
-      <a href="#top" class="logo">~/<span class="logo-name">john-sperry</span><span class="cursor">▌</span></a>
-      <nav class="site-nav">
+    <div class="wrap bar">
+      <a class="name" href="#top">John Sperry</a>
+      <span class="mono hops">path: <b>business grad → identity engineer</b> · <span data-hops>9</span> hops</span>
+      <nav class="mono" aria-label="Sections">
         <a href="#about">about</a>
-        <a href="#experience">experience</a>
+        <a href="#path">path</a>
         <a href="#projects">projects</a>
         <a href="#skills">skills</a>
         <a href="#contact">contact</a>
-        <span class="status"><span class="status-dot"></span>open to opportunities</span>
       </nav>
     </div>
   </header>
 
   <main id="top">
     <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">// Azure Cloud Security &amp; Identity Engineer</p>
-          <h1>Identity and access,<br /><span class="accent-text">engineered for least privilege.</span></h1>
-          <p class="hero-sub">
-            Hardening Azure identity and infrastructure with Terraform IaC.
-            Compliance is an outcome of strong security, not the objective itself.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-solid" href="#projects">view projects →</a>
-            <a class="btn btn-outline" href="https://github.com/Josperdo" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-              </svg>
-              github
-            </a>
-            <a class="btn btn-outline" href="https://www.linkedin.com/in/johnrobsperry/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false">
-                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667h-3.554v-11.452h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zm-15.11-13.019c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019h-3.564v-11.452h3.564v11.452zm16.671-20.452h-20.454c-.982 0-1.778.795-1.778 1.778v20.445c0 .982.796 1.778 1.778 1.778h20.451c.981 0 1.782-.796 1.782-1.778v-20.445c0-.983-.801-1.778-1.782-1.778z"/>
-              </svg>
-              linkedin
-            </a>
+    <section class="hero wrap">
+      <p class="mono query">&gt; MATCH p = shortestPath((<span>me</span>)-[*]-&gt;(<span>"Cloud Security Engineer"</span>)) RETURN p</p>
+      <h1>John Sperry</h1>
+      <p class="role">Cloud security &amp; identity engineer</p>
+      <p class="mono stack">Azure · Entra ID · Terraform · least privilege by default</p>
+      <p class="hero-links">
+        <a class="btn solid icon-btn" href="https://github.com/Josperdo" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a class="btn icon-btn" href="https://www.linkedin.com/in/johnrobsperry/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667h-3.554v-11.452h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zm-15.11-13.019c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019h-3.564v-11.452h3.564v11.452zm16.671-20.452h-20.454c-.982 0-1.778.795-1.778 1.778v20.445c0 .982.796 1.778 1.778 1.778h20.451c.981 0 1.782-.796 1.782-1.778v-20.445c0-.983-.801-1.778-1.782-1.778z"/></svg>
+          LinkedIn
+        </a>
+      </p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="wrap">
+      <div class="section-head"><h2>About</h2><span class="mono">the short version</span></div>
+      <div class="about">
+        <p>
+          I secure Azure environments where governance and operations work together, hands-on with
+          Entra ID, Azure RBAC, Azure Policy, Sentinel, and Terraform. I treat compliance (SOC 2, HIPAA,
+          FedRAMP, CMMC, NIST 800-53) as the outcome of strong security architecture, not the goal
+          itself. Lately I'm broadening beyond the Microsoft identity stack with Okta, SailPoint, and
+          CyberArk.
+        </p>
+      </div>
+    </section>
+
+    <!-- The path (experience + credentials). Line drawing is in js/path.js. -->
+    <section id="path" class="wrap">
+      <div class="section-head"><h2>The path</h2><span class="mono">every hop, and what it granted</span></div>
+      <div class="legend mono" aria-hidden="true"><span class="lg-role">● experience</span><span class="lg-cred">◆ credential</span></div>
+
+      <div class="journey">
+        <svg class="trace" aria-hidden="true" focusable="false"><path class="trace-ghost" /><path class="trace-line" /></svg>
+
+        <div class="stop claim right" style="--dx:-20px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · degree</span>
+            <h3>BS, Business Administration</h3>
+            <p class="org">California State University, Channel Islands</p>
           </div>
         </div>
-        <div class="terminal" aria-hidden="true">
-          <div class="terminal-titlebar">
-            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
-            <span class="terminal-title">access-review — zsh</span>
+
+        <div class="stop left" style="--dx:26px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="card">
+            <span class="mono edge">HasSession → Entra ID</span>
+            <span class="mono when">2021 – 2023</span>
+            <h3>Web Systems Analyst</h3>
+            <p class="org">XPRIZE</p>
+            <p>Ran identity for 100+ users: provisioning, conditional access, SSO, and the full identity lifecycle in Microsoft 365.</p>
+            <p class="gained mono"><span>Entra ID</span><span>Conditional Access</span><span>SSO</span></p>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> access-review --scope prod
-scanning 6 accounts · 142 identities
-<span class="t-warn">⚠ 9 roles flagged over-permissioned</span>
-<span class="t-warn">⚠ 4 stale access keys &gt; 90d</span>
-<span class="t-ok">✓ remediation plan drafted</span>
-<span class="t-prompt">$</span> <span class="cursor">▌</span></pre>
+        </div>
+
+        <!-- TODO(John): replace placeholder quote before merging -->
+        <div class="why">
+          <span class="mono">// why cybersecurity?</span>
+          <blockquote>"Keeping systems running showed me how easily they break. I wanted to be the one protecting them."</blockquote>
+        </div>
+
+        <div class="stop claim right" style="--dx:-18px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · certification</span>
+            <h3>Security+</h3>
+            <p class="org">CompTIA</p>
+          </div>
+        </div>
+
+        <div class="stop left" style="--dx:22px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="card">
+            <span class="mono edge">MemberOf → Compliance</span>
+            <span class="mono when">2023 – present</span>
+            <h3>Information Technology Analyst</h3>
+            <p class="org">Signature Performance, Inc.</p>
+            <p>SOC 2, HIPAA, FedRAMP, and CMMC: mapping controls, validating third-party configs, and streamlining audit prep.</p>
+            <p class="gained mono"><span>SOC 2</span><span>FedRAMP</span><span>Control mapping</span></p>
+          </div>
+        </div>
+
+        <div class="stop claim right" style="--dx:-24px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · certifications</span>
+            <h3>CySA+, PenTest+, CASP+</h3>
+            <p class="org">CompTIA</p>
+          </div>
+        </div>
+
+        <div class="stop claim right" style="--dx:-6px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · degree</span>
+            <h3>MS, Cybersecurity &amp; Information Assurance</h3>
+            <p class="org">Western Governors University</p>
+          </div>
+        </div>
+
+        <!-- TODO(John): replace placeholder quote before merging -->
+        <div class="why">
+          <span class="mono">// why identity &amp; cloud?</span>
+          <blockquote>"Almost every finding came back to the same question: who has access to what, and should they?"</blockquote>
+        </div>
+
+        <div class="stop left" style="--dx:24px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="card">
+            <span class="mono edge">HasRole → PIM / RBAC</span>
+            <span class="mono when">2024 – present</span>
+            <h3>Cloud Security Consultant</h3>
+            <p class="org">Auxidus Technologies</p>
+            <p>MFA, PIM, and RBAC enforcing least privilege across multi-tenant client environments, plus Sentinel detection and response.</p>
+            <p class="gained mono"><span>PIM</span><span>Azure RBAC</span><span>Sentinel</span></p>
+          </div>
+        </div>
+
+        <div class="stop claim right" style="--dx:-20px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · certification</span>
+            <h3>Azure Administrator Associate</h3>
+            <p class="org">Microsoft · AZ-104</p>
+          </div>
+        </div>
+
+        <div class="stop claim right" style="--dx:-4px">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="claim-card">
+            <span class="mono label">claim added · CanEscalate → Architect</span>
+            <h3>Azure Solutions Architect Expert</h3>
+            <p class="org">Microsoft · AZ-305</p>
+          </div>
+        </div>
+
+        <div class="stop target">
+          <div class="dot-col"><span class="node-dot"></span></div>
+          <div class="card">
+            <span class="mono path-found">✓ path found · <span data-hops>9</span> hops</span>
+            <h3>Cloud Security &amp; Identity Engineer</h3>
+            <p>The next hop. Open to roles and consulting in cloud security, IAM, and identity engineering.</p>
+            <a class="btn solid" href="#projects">see the work</a><a class="btn" href="https://www.linkedin.com/in/johnrobsperry/" target="_blank" rel="noopener">linkedin</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <div class="container">
-      <section id="about">
-        <h2 class="section-label">/about</h2>
-        <p class="about-copy">
-          Security professional specializing in Azure cloud security, identity governance, and
-          infrastructure. I'm a Microsoft Certified Azure Solutions Architect Expert, hands-on with
-          Microsoft Entra ID, Azure RBAC, Azure Policy, Microsoft Sentinel, and Terraform. I focus on
-          secure Azure environments where governance and operations work together.
-        </p>
-        <p class="about-copy">
-          My background supports SOC 2, HIPAA, FedRAMP, CMMC, and NIST 800-53 compliance, but I treat
-          compliance as the outcome of strong security architecture, not the goal itself.
-        </p>
-        <p class="about-copy">
-          Outside of work, I build open-source identity tooling (Entra ID attack-path visualization,
-          audit checks through Microsoft Graph, SAML SSO login diagnostics), deploy infrastructure
-          with Terraform, and test identity and security configurations hands-on. I'm currently
-          broadening beyond the Microsoft identity stack by studying Okta, SailPoint, and CyberArk
-          for SSO and lifecycle, identity governance, and privileged access.
-        </p>
-      </section>
+    <!-- Projects -->
+    <section id="projects" class="wrap">
+      <div class="section-head">
+        <h2>Selected work</h2><span class="mono">6 projects</span>
+        <a class="mono all-link" href="https://github.com/Josperdo" target="_blank" rel="noopener">all projects ↗</a>
+      </div>
 
-      <section id="experience">
-        <h2 class="section-label">/experience</h2>
-
-        <article class="job">
-          <div class="job-header">
-            <h3>Information Technology Analyst <span class="company">— Signature Performance, Inc.</span></h3>
-            <span class="dates">Oct 2023 – Present</span>
-          </div>
-          <ul>
-            <li>Streamlined SOC 2 audit preparation by designing alert filtering and reporting workflows that simplify control scope validation; coordinate evidence collection across SOC 2, HIPAA, FedRAMP, and CMMC.</li>
-            <li>Map controls to compliance requirements and document findings; validate vendor-managed and third-party system configurations before production, identifying control gaps.</li>
-            <li>Evaluate proposed tools and integrations against stakeholder security requirements, cost, and compatibility.</li>
-            <li>Partner with engineering and operations to prioritize and remediate findings against risk and deadlines.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-header">
-            <h3>Cloud Security Consultant <span class="company">— Auxidus Technologies</span></h3>
-            <span class="dates">Dec 2024 – Present</span>
-          </div>
-          <ul>
-            <li>Configure Microsoft Entra ID authentication (MFA) and authorization (PIM, RBAC) controls enforcing least privilege across multi-tenant client environments to enable secure cloud deployments.</li>
-            <li>Deploy and configure Azure resources and security controls using Microsoft Sentinel (SIEM) and identity platforms for threat detection and incident response.</li>
-            <li>Assess security posture of cloud applications, integrations, and APIs pre-deployment; identify vulnerabilities, access provisioning issues, and compliance gaps and recommend remediation.</li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-header">
-            <h3>Web Systems Analyst <span class="company">— XPRIZE</span></h3>
-            <span class="dates">Apr 2021 – Oct 2023</span>
-          </div>
-          <ul>
-            <li>Administered Azure Active Directory (Entra ID) user provisioning, access policies, and identity lifecycle management for 100+ users in a Microsoft 365 environment; supported SSO.</li>
-            <li>Enforced least-privilege and conditional access policies protecting sensitive data and competition platforms.</li>
-            <li>Resolved access, infrastructure, and compliance tickets with high satisfaction scores; diagnosed complex infrastructure and application issues to improve system stability.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section id="projects">
-        <div class="section-row">
-          <h2 class="section-label">/featured</h2>
-          <a class="all-link" href="https://github.com/Josperdo" target="_blank" rel="noopener">all projects →</a>
+      <article class="proj">
+        <span class="num">01</span>
+        <div>
+          <h3>Acheron: Entra ID Attack Path Visualizer</h3>
+          <p>Read-only, BloodHound-style graph of Entra ID identities, service principals, and AI agents showing privilege-escalation paths; risk scoring, plain-English queries (optional Ollama/Anthropic LLM over pseudonymized data), and review-only PowerShell/Terraform fixes.</p>
+          <span class="mono tags">Python · FastAPI · React · Graph API · LLM</span>
         </div>
+        <a class="mono" href="https://github.com/Josperdo/acheron" target="_blank" rel="noopener">view →</a>
+      </article>
 
-        <ol class="project-list">
-          <li class="project-row">
-            <span class="project-num">01</span>
-            <div class="project-main">
-              <h3>Acheron: Entra ID Attack Path Visualizer <span class="project-tags">Python · FastAPI · React · Graph API · LLM</span></h3>
-              <p>Read-only, BloodHound-style graph of Entra ID identities, service principals, and AI agents showing privilege-escalation paths; risk scoring, plain-English queries (optional Ollama/Anthropic LLM over pseudonymized data), and review-only PowerShell/Terraform fixes.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/acheron" target="_blank" rel="noopener">view →</a>
-          </li>
+      <article class="proj">
+        <span class="num">02</span>
+        <div>
+          <h3>SSOtrace</h3>
+          <p>Offline Go CLI diagnosing failed SAML 2.0 SSO logins from browser HAR captures (audience/ACS mismatches, clock skew, certificate and signature errors, IdP error codes); flags OAuth 2.0/OIDC redirect loops and redacts captures fail-closed for safe sharing.</p>
+          <span class="mono tags">Go · SAML · OIDC · CLI</span>
+        </div>
+        <a class="mono" href="https://github.com/Josperdo/ssotrace" target="_blank" rel="noopener">view →</a>
+      </article>
 
-          <li class="project-row">
-            <span class="project-num">02</span>
-            <div class="project-main">
-              <h3>SSOtrace <span class="project-tags">Go · SAML · OIDC · CLI</span></h3>
-              <p>Offline Go CLI diagnosing failed SAML 2.0 SSO logins from browser HAR captures (audience/ACS mismatches, clock skew, certificate and signature errors, IdP error codes); flags OAuth 2.0/OIDC redirect loops and redacts captures fail-closed for safe sharing.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/ssotrace" target="_blank" rel="noopener">view →</a>
-          </li>
+      <article class="proj">
+        <span class="num">03</span>
+        <div>
+          <h3>Cloud Security Operations Lab Infrastructure</h3>
+          <p>Terraform-deployed multi-cloud SOC lab (Azure Sentinel; AWS GuardDuty, CloudTrail, CloudWatch) with 23 MITRE ATT&amp;CK-mapped detections in KQL and CloudWatch, including CIS AWS Benchmark controls; KMS-encrypted SNS/EventBridge alerting, live attack-simulation testing, and checkov/tfsec policy-as-code in GitHub Actions CI.</p>
+          <span class="mono tags">Azure · AWS · Terraform · KQL</span>
+        </div>
+        <a class="mono" href="https://github.com/Josperdo/cloud-soc-terraform" target="_blank" rel="noopener">view →</a>
+      </article>
 
-          <li class="project-row">
-            <span class="project-num">03</span>
-            <div class="project-main">
-              <h3>Cloud Security Operations Lab Infrastructure <span class="project-tags">Azure · AWS · Terraform · KQL</span></h3>
-              <p>Terraform-deployed multi-cloud SOC lab (Azure Sentinel; AWS GuardDuty, CloudTrail, CloudWatch) with 23 MITRE ATT&amp;CK-mapped detections in KQL and CloudWatch, including CIS AWS Benchmark controls; KMS-encrypted SNS/EventBridge alerting, live attack-simulation testing, and checkov/tfsec policy-as-code in GitHub Actions CI.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/cloud-soc-terraform" target="_blank" rel="noopener">view →</a>
-          </li>
+      <details class="more">
+        <summary class="mono"><span class="when-closed">show more ↓</span><span class="when-open">show fewer ↑</span></summary>
+        <article class="proj">
+          <span class="num">04</span>
+          <div>
+            <h3>Entra ID Audit Tool</h3>
+            <p>Automated Entra ID governance auditing via Microsoft Graph covering identity/access risk checks with a self-contained dashboard.</p>
+            <span class="mono tags">PowerShell · Microsoft Graph · Entra ID</span>
+          </div>
+          <a class="mono" href="https://github.com/Josperdo/entra-id-audit-tool" target="_blank" rel="noopener">view →</a>
+        </article>
 
-          <li class="project-row">
-            <span class="project-num">04</span>
-            <div class="project-main">
-              <h3>Entra ID Audit Tool <span class="project-tags">PowerShell · Microsoft Graph · Entra ID</span></h3>
-              <p>Automated Entra ID governance auditing via Microsoft Graph covering identity/access risk checks with a self-contained dashboard.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/entra-id-audit-tool" target="_blank" rel="noopener">view →</a>
-          </li>
+        <article class="proj">
+          <span class="num">05</span>
+          <div>
+            <h3>Blue Team Detection Lab</h3>
+            <p>Docker-based SOC lab for detection engineering: mock log generation, attack simulation, and prebuilt KQL/SPL/PromQL detection queries mapped to MITRE ATT&amp;CK.</p>
+            <span class="mono tags">Docker · ELK · Detection Engineering</span>
+          </div>
+          <a class="mono" href="https://github.com/Josperdo/soc-lab-docker" target="_blank" rel="noopener">view →</a>
+        </article>
 
-          <li class="project-row">
-            <span class="project-num">05</span>
-            <div class="project-main">
-              <h3>Blue Team Detection Lab <span class="project-tags">Docker · ELK · Detection Engineering</span></h3>
-              <p>Docker-based SOC lab for detection engineering: mock log generation, attack simulation, and prebuilt KQL/SPL/PromQL detection queries mapped to MITRE ATT&amp;CK.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/soc-lab-docker" target="_blank" rel="noopener">view →</a>
-          </li>
+        <article class="proj">
+          <span class="num">06</span>
+          <div>
+            <h3>Cloud Resume (this site)</h3>
+            <p>Serverless Azure architecture: Python Functions API, Cosmos DB, Bicep IaC, GitHub Actions CI/CD, custom domain.</p>
+            <span class="mono tags">Bicep · Azure Functions · Cosmos DB</span>
+          </div>
+          <a class="mono" href="https://github.com/Josperdo/AzureResume" target="_blank" rel="noopener">view →</a>
+        </article>
+      </details>
+    </section>
 
-          <li class="project-row">
-            <span class="project-num">06</span>
-            <div class="project-main">
-              <h3>Cloud Resume (this site) <span class="project-tags">Bicep · Azure Functions · Cosmos DB</span></h3>
-              <p>Serverless Azure architecture: Python Functions API, Cosmos DB, Bicep IaC, GitHub Actions CI/CD, custom domain.</p>
-            </div>
-            <a class="view-link" href="https://github.com/Josperdo/AzureResume" target="_blank" rel="noopener">view →</a>
-          </li>
-        </ol>
-      </section>
+    <!-- Skills, framed as the identity's effective permissions at the end of the path -->
+    <section id="skills" class="wrap">
+      <div class="section-head"><h2>Effective permissions</h2><span class="mono">everything this identity holds today</span></div>
 
-      <section id="skills">
-        <h2 class="section-label">/skills</h2>
-
-        <h3 class="group-label">Languages</h3>
-        <ul class="pill-list">
-          <li class="pill">Python</li>
-          <li class="pill">Go</li>
-          <li class="pill">PowerShell</li>
-          <li class="pill">Bash</li>
-          <li class="pill">JSON/YAML</li>
-          <li class="pill">KQL</li>
-          <li class="pill">SPL</li>
-          <li class="pill">PromQL</li>
-        </ul>
-
-        <h3 class="group-label">Databases</h3>
-        <ul class="pill-list">
-          <li class="pill">SQL</li>
-          <li class="pill">PostgreSQL</li>
-          <li class="pill">SQLite</li>
-          <li class="pill">Cosmos DB</li>
-        </ul>
-
-        <h3 class="group-label">Platforms</h3>
-
-        <h4 class="subgroup-label">Azure</h4>
-        <ul class="pill-list">
-          <li class="pill">Entra ID</li>
-          <li class="pill">PIM</li>
-          <li class="pill">Conditional Access</li>
-          <li class="pill">Azure RBAC</li>
-          <li class="pill">Managed Identity</li>
-          <li class="pill">Azure Policy</li>
-          <li class="pill">Key Vault</li>
-          <li class="pill">Azure Functions</li>
-          <li class="pill">Sentinel</li>
-          <li class="pill">Defender for Cloud</li>
-          <li class="pill">Log Analytics</li>
-          <li class="pill">Azure Monitor</li>
-        </ul>
-
-        <h4 class="subgroup-label">AWS</h4>
-        <ul class="pill-list">
-          <li class="pill">IAM</li>
-          <li class="pill">VPC</li>
-          <li class="pill">EC2</li>
-          <li class="pill">S3</li>
-          <li class="pill">Lambda</li>
-        </ul>
-
-        <h3 class="group-label">Tools</h3>
-        <ul class="pill-list">
-          <li class="pill">Docker</li>
-          <li class="pill">Elastic Stack (ELK)</li>
-          <li class="pill">Terraform</li>
-          <li class="pill">Bicep</li>
-          <li class="pill">Linux</li>
-          <li class="pill">Git</li>
-          <li class="pill">Windows</li>
-          <li class="pill">GitHub Actions</li>
-          <li class="pill">Microsoft Graph</li>
-          <li class="pill">Flask</li>
-          <li class="pill">Nmap</li>
-          <li class="pill">Microsoft 365</li>
-          <li class="pill">Jira</li>
-          <li class="pill">Onspring</li>
-          <li class="pill">Zendesk</li>
-        </ul>
-
-        <h3 class="group-label">Expertise</h3>
-        <ul class="pill-list">
-          <li class="pill">Identity &amp; Access Management</li>
-          <li class="pill">MFA/SSO</li>
-          <li class="pill">SAML 2.0</li>
-          <li class="pill">OAuth 2.0 / OIDC</li>
-          <li class="pill">Least-Privilege Access Models</li>
-          <li class="pill">Cloud Security</li>
-          <li class="pill">Zero-Trust Architecture</li>
-          <li class="pill">Risk Assessment</li>
-          <li class="pill">NIST RMF</li>
-          <li class="pill">NIST 800-53</li>
-          <li class="pill">FedRAMP</li>
-          <li class="pill">SOC 2</li>
-          <li class="pill">HIPAA</li>
-          <li class="pill">CMMC</li>
-          <li class="pill">Threat Detection</li>
-          <li class="pill">Detection Engineering</li>
-          <li class="pill">MITRE ATT&amp;CK</li>
-          <li class="pill">Incident Response</li>
-          <li class="pill">Vulnerability Assessment</li>
-          <li class="pill">Business Continuity &amp; Disaster Recovery</li>
-        </ul>
-
-        <h3 class="group-label">Certifications</h3>
-        <ul class="pill-list">
-          <li class="pill pill--accent">AZ-305</li>
-          <li class="pill pill--accent">AZ-104</li>
-          <li class="pill pill--accent">Security+</li>
-          <li class="pill pill--accent">CASP+</li>
-          <li class="pill pill--accent">CySA+</li>
-          <li class="pill pill--accent">PenTest+</li>
-          <li class="pill">Terraform Associate (in progress)</li>
-        </ul>
-
-        <h3 class="group-label">Education</h3>
-        <ul class="edu-list">
-          <li><strong>Western Governors University</strong> — MS in Cybersecurity and Information Assurance</li>
-          <li><strong>California State University, Channel Islands</strong> — BS in Business Administration</li>
-        </ul>
-      </section>
-    </div>
+      <dl class="perms">
+        <div class="perm">
+          <dt class="mono">scope: languages</dt>
+          <dd>Python · Go · PowerShell · Bash · JSON/YAML · KQL · SPL · PromQL</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">scope: databases</dt>
+          <dd>SQL · PostgreSQL · SQLite · Cosmos DB</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">scope: azure</dt>
+          <dd>Entra ID · PIM · Conditional Access · Azure RBAC · Managed Identity · Azure Policy · Key Vault · Azure Functions · Sentinel · Defender for Cloud · Log Analytics · Azure Monitor</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">scope: aws</dt>
+          <dd>IAM · VPC · EC2 · S3 · Lambda</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">scope: tools</dt>
+          <dd>Terraform · Bicep · GitHub Actions · Microsoft Graph · Docker · Elastic Stack (ELK) · Linux · Git · Windows · Flask · Nmap · Microsoft 365 · Jira · Onspring · Zendesk</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">scope: expertise</dt>
+          <dd>Identity &amp; Access Management · MFA/SSO · SAML 2.0 · OAuth 2.0 / OIDC · Least-Privilege Access Models · Cloud Security · Zero-Trust Architecture · Risk Assessment · NIST RMF · NIST 800-53 · FedRAMP · SOC 2 · HIPAA · CMMC · Threat Detection · Detection Engineering · MITRE ATT&amp;CK · Incident Response · Vulnerability Assessment · Business Continuity &amp; Disaster Recovery</dd>
+        </div>
+        <div class="perm eligible">
+          <dt class="mono">eligible · pending activation</dt>
+          <dd>HashiCorp Terraform Associate (in progress)</dd>
+        </div>
+      </dl>
+    </section>
   </main>
 
-  <footer class="site-footer" id="contact">
-    <div class="container footer-row">
-      <p class="footer-meta">
-        © 2026 John Sperry — built on Azure, deployed via GitHub Actions.
-      </p>
+  <footer id="contact" class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <p class="footer-title">Get in touch</p>
+        <p class="mono footer-meta">© 2026 John Sperry · built on Azure, deployed via GitHub Actions</p>
+      </div>
       <div class="footer-links">
         <a href="https://github.com/Josperdo" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false">
             <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
           </svg>
         </a>
         <a href="https://www.linkedin.com/in/johnrobsperry/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false">
             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667h-3.554v-11.452h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zm-15.11-13.019c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019h-3.564v-11.452h3.564v11.452zm16.671-20.452h-20.454c-.982 0-1.778.795-1.778 1.778v20.445c0 .982.796 1.778 1.778 1.778h20.451c.981 0 1.782-.796 1.782-1.778v-20.445c0-.983-.801-1.778-1.782-1.778z"/>
           </svg>
         </a>
@@ -332,6 +319,7 @@ scanning 6 accounts · 142 identities
     </div>
   </footer>
 
+  <script src="js/path.js"></script>
   <script src="js/counter.js"></script>
 </body>
 </html>
