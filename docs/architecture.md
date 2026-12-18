@@ -30,7 +30,7 @@ flowchart LR
     WhatIf -.->|provisions| Azure
 ```
 
-A visitor's browser hits the Static Web App directly over HTTPS (Azure's free managed certificate, custom domain `josperdo.com`). The frontend is static HTML/CSS/vanilla JS — no framework, no build step. The one dynamic piece, `GET /api/count`, is requested as a relative path and proxied same-origin through SWA straight to the managed Python Function; the browser never makes a cross-origin request in normal operation (see [CORS locked down as defense-in-depth](#cors-locked-down-as-defense-in-depth) below).
+A visitor's browser hits the Static Web App directly over HTTPS (Azure's free managed certificate, custom domain `josperdo.com`). The frontend is static HTML/CSS/vanilla JS — no framework, no build step, and no third-party requests at page load (fonts are self-hosted rather than pulled from a font CDN). The one dynamic piece, `GET /api/count`, is requested as a relative path and proxied same-origin through SWA straight to the managed Python Function; the browser never makes a cross-origin request in normal operation (see [CORS locked down as defense-in-depth](#cors-locked-down-as-defense-in-depth) below).
 
 ## Request flow
 

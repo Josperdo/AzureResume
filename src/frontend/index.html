@@ -8,23 +8,32 @@
   <meta name="theme-color" content="#f1ede4" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
+  <link rel="canonical" href="https://josperdo.com/" />
+
+  <!-- Link previews (LinkedIn, Slack, iMessage, X...). Image URLs must be absolute. -->
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://josperdo.com/" />
+  <meta property="og:site_name" content="John Sperry" />
   <meta property="og:title" content="John Sperry — Azure Cloud Security &amp; Identity Engineer" />
   <meta property="og:description" content="Azure cloud security and identity engineer hardening Entra ID, Azure RBAC, and Sentinel with Terraform IaC, built for least privilege." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content="https://josperdo.com/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="John Sperry, cloud security and identity engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://josperdo.com/og-image.png" />
   <meta name="twitter:title" content="John Sperry — Azure Cloud Security &amp; Identity Engineer" />
   <meta name="twitter:description" content="Azure cloud security and identity engineer hardening Entra ID, Azure RBAC, and Sentinel with Terraform IaC, built for least privilege." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" />
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="wrap bar">
       <a class="name" href="#top">John Sperry</a>
-      <span class="mono hops">path: <b>business grad → identity engineer</b> · <span data-hops>9</span> hops</span>
       <nav class="mono" aria-label="Sections">
         <a href="#about">about</a>
         <a href="#path">path</a>
@@ -38,7 +47,7 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero wrap">
-      <p class="mono query">&gt; MATCH p = shortestPath((<span>me</span>)-[*]-&gt;(<span>"Cloud Security Engineer"</span>)) RETURN p</p>
+      <!-- Query line hidden for now; markup + CSS saved in ROADMAP.md to restore. -->
       <h1>John Sperry</h1>
       <p class="role">Cloud security &amp; identity engineer</p>
       <p class="mono stack">Azure · Entra ID · Terraform · least privilege by default</p>
@@ -261,38 +270,46 @@
       </details>
     </section>
 
-    <!-- Skills, framed as the identity's effective permissions at the end of the path -->
+    <!-- Skills -->
     <section id="skills" class="wrap">
-      <div class="section-head"><h2>Effective permissions</h2><span class="mono">everything this identity holds today</span></div>
+      <div class="section-head"><h2>Skills</h2><span class="mono">what I work with</span></div>
 
       <dl class="perms">
         <div class="perm">
-          <dt class="mono">scope: languages</dt>
+          <dt class="mono">languages</dt>
           <dd>Python · Go · PowerShell · Bash · JSON/YAML · KQL · SPL · PromQL</dd>
         </div>
         <div class="perm">
-          <dt class="mono">scope: databases</dt>
+          <dt class="mono">databases</dt>
           <dd>SQL · PostgreSQL · SQLite · Cosmos DB</dd>
         </div>
         <div class="perm">
-          <dt class="mono">scope: azure</dt>
+          <dt class="mono">azure</dt>
           <dd>Entra ID · PIM · Conditional Access · Azure RBAC · Managed Identity · Azure Policy · Key Vault · Azure Functions · Sentinel · Defender for Cloud · Log Analytics · Azure Monitor</dd>
         </div>
         <div class="perm">
-          <dt class="mono">scope: aws</dt>
+          <dt class="mono">aws</dt>
           <dd>IAM · VPC · EC2 · S3 · Lambda</dd>
         </div>
         <div class="perm">
-          <dt class="mono">scope: tools</dt>
+          <dt class="mono">tools</dt>
           <dd>Terraform · Bicep · GitHub Actions · Microsoft Graph · Docker · Elastic Stack (ELK) · Linux · Git · Windows · Flask · Nmap · Microsoft 365 · Jira · Onspring · Zendesk</dd>
         </div>
         <div class="perm">
-          <dt class="mono">scope: expertise</dt>
-          <dd>Identity &amp; Access Management · MFA/SSO · SAML 2.0 · OAuth 2.0 / OIDC · Least-Privilege Access Models · Cloud Security · Zero-Trust Architecture · Risk Assessment · NIST RMF · NIST 800-53 · FedRAMP · SOC 2 · HIPAA · CMMC · Threat Detection · Detection Engineering · MITRE ATT&amp;CK · Incident Response · Vulnerability Assessment · Business Continuity &amp; Disaster Recovery</dd>
+          <dt class="mono">identity</dt>
+          <dd>Identity &amp; Access Management · MFA/SSO · SAML 2.0 · OAuth 2.0 / OIDC · Least-Privilege Access Models · Zero-Trust Architecture</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">security operations</dt>
+          <dd>Cloud Security · Threat Detection · Detection Engineering · MITRE ATT&amp;CK · Incident Response · Vulnerability Assessment</dd>
+        </div>
+        <div class="perm">
+          <dt class="mono">compliance &amp; risk</dt>
+          <dd>SOC 2 · HIPAA · FedRAMP · CMMC · NIST 800-53 · NIST RMF · Risk Assessment · Business Continuity &amp; Disaster Recovery</dd>
         </div>
         <div class="perm eligible">
-          <dt class="mono">eligible · pending activation</dt>
-          <dd>HashiCorp Terraform Associate (in progress)</dd>
+          <dt class="mono">in progress</dt>
+          <dd>HashiCorp Terraform Associate</dd>
         </div>
       </dl>
     </section>

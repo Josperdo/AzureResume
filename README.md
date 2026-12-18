@@ -54,7 +54,7 @@ The connection string flowing from Cosmos DB into the Function is resolved live 
 
 | Layer | Choice |
 |---|---|
-| Frontend | Static HTML/CSS/vanilla JS, no framework |
+| Frontend | Static HTML/CSS/vanilla JS, no framework, no build step; self-hosted fonts |
 | Hosting | Azure Static Web Apps — Free tier, managed Functions (no separate Function App resource) |
 | API | Python, Azure Functions v2 programming model |
 | Database | Azure Cosmos DB (NoSQL API), provisioned throughput with `enableFreeTier: true` |
@@ -89,7 +89,11 @@ The connection string flowing from Cosmos DB into the Function is resolved live 
 │   ├── frontend/
 │   │   ├── index.html
 │   │   ├── css/styles.css
-│   │   ├── js/counter.js
+│   │   ├── js/
+│   │   │   ├── counter.js
+│   │   │   └── path.js
+│   │   ├── fonts/            # self-hosted woff2 + OFL licenses
+│   │   ├── og-image.png      # link-preview card (1200x630)
 │   │   ├── favicon.svg
 │   │   ├── robots.txt
 │   │   └── staticwebapp.config.json
@@ -97,6 +101,8 @@ The connection string flowing from Cosmos DB into the Function is resolved live 
 │       ├── function_app.py
 │       ├── requirements.txt
 │       └── host.json
+├── design/
+│   └── og-image.html         # source for og-image.png (not deployed)
 ├── tests/
 │   ├── conftest.py
 │   ├── requirements.txt
@@ -112,7 +118,8 @@ The connection string flowing from Cosmos DB into the Function is resolved live 
 
 - **`.github/workflows/`** — GitHub Actions definitions. `deploy.yml` deploys the frontend and Python API together; `infra.yml` runs a Bicep `what-if` diff on pull requests and deploys on merge to `main` via GitHub OIDC (no static secret) — see [docs/decisions](docs/decisions/README.md) #5 for why the manual-approval reviewer gate was evaluated and deliberately dropped.
 - **`infra/`** — Bicep IaC. `main.bicep` orchestrates the `cosmos.bicep` (account, database, container, free tier) and `staticWebApp.bicep` (Static Web App + the connection-string and CORS-origin app settings) modules. `monitoring.bicep` is a Phase 2 stub, not yet wired in.
-- **`src/frontend/`** — the static resume site: plain HTML/CSS/JS, no framework.
+- **`src/frontend/`** — the static resume site: plain HTML/CSS/JS, no framework. `js/path.js` draws the scroll-driven career "privilege path"; `js/counter.js` pings the visitor-counter API.
+- **`design/`** — source for the link-preview image (`og-image.png`). Kept outside `src/frontend` so it isn't deployed; regeneration steps are in the file's header comment.
 - **`src/api/`** — the Python Azure Functions API (`function_app.py`) that reads/increments the visitor counter.
 - **`tests/`** — pytest unit tests for the API, with a mocked Cosmos client.
 - **`docs/`** — [architecture notes](docs/architecture.md) and [architecture decision records](docs/decisions/README.md).
@@ -123,19 +130,23 @@ The connection string flowing from Cosmos DB into the Function is resolved live 
 Technology: Azure Static Web Apps (Free tier)
 Deployed directly into the SWA resource, which provides global distribution and a free managed HTTPS certificate out of the box.
 
-**2. Visitor Tracking**
+**2. Design**
+Technology: vanilla HTML/CSS/JS, inline SVG
+The site is framed as an identity "privilege path": a career timeline where roles and credentials are nodes, and an SVG line draws itself through them as you scroll (`js/path.js`, no dependencies). It degrades cleanly: without JavaScript the full content is still readable, and with `prefers-reduced-motion` the path is drawn immediately. Text colours meet WCAG AA contrast. Fonts (Fraunces, IBM Plex Mono, both SIL OFL) are self-hosted, so a visit never sends the visitor's IP to a third-party font CDN, and Open Graph/Twitter meta tags plus `og-image.png` give the site a proper link preview when shared.
+
+**3. Visitor Tracking**
 Technology: Azure Functions (Python, SWA-managed), Cosmos DB
 The frontend calls `/api/count` as a relative path, proxied same-origin through the Static Web App to the managed Function. The Function atomically increments a counter document in Cosmos DB and returns the current count.
 
-**3. Infrastructure as Code**
+**4. Infrastructure as Code**
 Technology: Bicep
 Every resource — the Cosmos DB account, database, container, and the Static Web App — is defined in Bicep and deployed via `az deployment group create`. No resource was created through the Portal.
 
-**4. CI/CD Pipeline**
+**5. CI/CD Pipeline**
 Technology: GitHub Actions
-One workflow deploys the frontend and API together on push to `main`; a second runs a Bicep `what-if` diff on pull requests and deploys infrastructure changes on merge, authenticating via GitHub OIDC federated credentials rather than a stored secret.
+One workflow deploys the frontend and API together on push to `main` (and to a temporary staging environment for every pull request, torn down when the PR closes); a second runs a Bicep `what-if` diff on pull requests and deploys infrastructure changes on merge, authenticating via GitHub OIDC federated credentials rather than a stored secret.
 
-**5. Secret Handling**
+**6. Secret Handling**
 Technology: Bicep `listConnectionStrings()`
 The Cosmos DB connection string is never stored anywhere — Bicep resolves it live at deploy time and writes it directly into the Static Web App's Function App settings. It doesn't appear in a GitHub secret, a `.bicepparam` file, or git history at any point.
 
