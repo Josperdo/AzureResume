@@ -111,8 +111,10 @@ main > section.wrap + section.wrap { margin-top: 110px; }  /* must out-rank .wra
 .section-head .all-link:hover { color: var(--signal-text); }
 
 /* ---------- About ---------- */
-/* The hero is short, so it needs less air above About than the big sections do. */
+/* Hero and About are short, so the gaps around About are smaller than the
+   110px used between the long sections. */
 main > #about { margin-top: 64px; }
+main > #path { margin-top: 64px; }
 .about { max-width: 62ch; }
 .about p { font-size: clamp(1.05rem, 1.5vw, 1.18rem); line-height: 1.6; }
 
@@ -300,7 +302,8 @@ main > #about { margin-top: 64px; }
   .bar nav, .hops { display: none; }
   .hero { padding-top: 48px; }
   main > section.wrap + section.wrap { margin-top: 80px; }
-  main > #about { margin-top: 48px; }
+  main > #about,
+  main > #path { margin-top: 48px; }
 
   .stop, .stop.left, .stop.right { grid-template-columns: 40px 1fr; margin-bottom: 60px; }
   .stop .dot-col { grid-column: 1 !important; }
