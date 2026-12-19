@@ -19,11 +19,6 @@
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let pathLength = 0;
 
-  // Hop count = edges between nodes, so it stays correct as stops change.
-  document.querySelectorAll("[data-hops]").forEach((el) => {
-    el.textContent = String(dots.length - 1);
-  });
-
   function centerOf(el, origin) {
     const r = el.getBoundingClientRect();
     return [r.left + r.width / 2 - origin.left, r.top + r.height / 2 - origin.top];
