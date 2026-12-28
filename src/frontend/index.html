@@ -101,7 +101,11 @@
             <span class="mono when">2021 – 2023</span>
             <h3>Web Systems Analyst</h3>
             <p class="org">XPRIZE</p>
-            <p>Ran identity for 100+ users: provisioning, conditional access, SSO, and the full identity lifecycle in Microsoft 365.</p>
+            <ul>
+              <li>Administered IAM for 100+ Microsoft 365 users in Azure AD (Entra ID): provisioning, deprovisioning, lifecycle changes, and SSO support.</li>
+              <li>Enforced least-privilege access with Conditional Access policies, protecting sensitive data and competition platforms.</li>
+              <li>Helped resolve 150+ access, infrastructure, and compliance tickets a week during peak periods.</li>
+            </ul>
             <p class="gained mono"><span>Entra ID</span><span>Conditional Access</span><span>SSO</span></p>
           </div>
         </div>
@@ -127,8 +131,12 @@
             <span class="mono when">2023 – present</span>
             <h3>Information Technology Analyst</h3>
             <p class="org">Signature Performance, Inc.</p>
-            <p>SOC 2, HIPAA, FedRAMP, and CMMC: mapping controls, validating third-party configs, and streamlining audit prep.</p>
-            <p class="gained mono"><span>SOC 2</span><span>FedRAMP</span><span>Control mapping</span></p>
+            <ul>
+              <li>Coordinated evidence for ~50 SOC 2 controls across 3–4 review cycles a year, with a tracked workflow that limited auditor follow-ups.</li>
+              <li>Supported identity governance and change-control audits using SQL, verifying admin access and production changes.</li>
+              <li>Mapped NIST 800-53, HIPAA, FedRAMP, and CMMC controls, tracking remediation with engineering in Jira and Confluence.</li>
+            </ul>
+            <p class="gained mono"><span>SOC 2</span><span>NIST 800-53</span><span>SQL</span></p>
           </div>
         </div>
 
@@ -162,8 +170,13 @@
             <span class="mono when">2024 – present</span>
             <h3>Cloud Security Consultant</h3>
             <p class="org">Auxidus Technologies (Part-time)</p>
-            <p>MFA, PIM, and RBAC enforcing least privilege across multi-tenant client environments, plus Sentinel detection and response.</p>
-            <p class="gained mono"><span>PIM</span><span>Azure RBAC</span><span>Sentinel</span></p>
+            <ul>
+              <li>Implemented just-in-time privileged access with Entra ID PIM and RBAC, expiring elevated global admin roles within about an hour.</li>
+              <li>Enforced resource tagging with Azure Policy, making cloud costs traceable and blocking untagged deployments.</li>
+              <li>Standardized onboarding with access groups, MFA, and a checklist, enforcing least privilege from day one.</li>
+              <li>Monitored Azure with Microsoft Sentinel for threat detection and incident response, and assessed apps and APIs before release.</li>
+            </ul>
+            <p class="gained mono"><span>PIM</span><span>Azure Policy</span><span>Sentinel</span></p>
           </div>
         </div>
 
@@ -208,7 +221,7 @@
         <span class="num">01</span>
         <div>
           <h3>Acheron: Entra ID Attack Path Visualizer</h3>
-          <p>Read-only, BloodHound-style graph of Entra ID identities, service principals, and AI agents showing privilege-escalation paths; risk scoring, plain-English queries (optional Ollama/Anthropic LLM over pseudonymized data), and review-only PowerShell/Terraform fixes.</p>
+          <p>Read-only, BloodHound-style graph exposing privilege-escalation paths across Entra ID identities, service principals, and AI agents, with risk scoring, optional LLM queries (Ollama/Anthropic) over pseudonymized data, and review-only PowerShell/Terraform fixes.</p>
           <span class="mono tags">Python · FastAPI · React · Graph API · LLM</span>
         </div>
         <a class="mono" href="https://github.com/Josperdo/acheron" target="_blank" rel="noopener">view →</a>
@@ -218,7 +231,7 @@
         <span class="num">02</span>
         <div>
           <h3>SSOtrace</h3>
-          <p>Offline Go CLI diagnosing failed SAML 2.0 SSO logins from browser HAR captures (audience/ACS mismatches, clock skew, certificate and signature errors, IdP error codes); flags OAuth 2.0/OIDC redirect loops and redacts captures fail-closed for safe sharing.</p>
+          <p>Offline Go CLI that diagnoses failed SAML 2.0 SSO logins from browser HAR captures, detecting audience/ACS, clock skew, certificate/signature, and IdP errors plus OAuth/OIDC redirect loops, with fail-closed redaction.</p>
           <span class="mono tags">Go · SAML · OIDC · CLI</span>
         </div>
         <a class="mono" href="https://github.com/Josperdo/ssotrace" target="_blank" rel="noopener">view →</a>
@@ -228,7 +241,7 @@
         <span class="num">03</span>
         <div>
           <h3>Cloud Security Operations Lab Infrastructure</h3>
-          <p>Terraform-deployed multi-cloud SOC lab (Azure Sentinel; AWS GuardDuty, CloudTrail, CloudWatch) with 23 MITRE ATT&amp;CK-mapped detections in KQL and CloudWatch, including CIS AWS Benchmark controls; KMS-encrypted SNS/EventBridge alerting, live attack-simulation testing, and checkov/tfsec policy-as-code in GitHub Actions CI.</p>
+          <p>Azure and AWS lab deployed with Terraform, with hardened VMs, VNet/VPC, and NSGs; 23 MITRE ATT&amp;CK-mapped detections in Microsoft Sentinel, Log Analytics (KQL), and CloudWatch, validated through live attack simulation; checkov/tfsec policy-as-code enforced in GitHub Actions CI.</p>
           <span class="mono tags">Azure · AWS · Terraform · KQL</span>
         </div>
         <a class="mono" href="https://github.com/Josperdo/cloud-soc-terraform" target="_blank" rel="noopener">view →</a>

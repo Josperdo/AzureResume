@@ -200,6 +200,8 @@ main > #path { margin-top: 64px; }
 .card h3 { margin: 2px 0 0; font-size: 1.5rem; font-weight: 600; letter-spacing: -.01em; line-height: 1.15; }
 .card .org { font-style: italic; color: var(--muted); margin-bottom: 8px; }
 .card p { font-size: 1rem; }
+.card ul { margin: 6px 0 0; padding-left: 18px; font-size: 1rem; line-height: 1.45; }
+.card li + li { margin-top: 6px; }
 .gained { margin-top: 12px !important; display: flex; flex-wrap: wrap; gap: 6px; }
 .gained span { border: 1px solid var(--rule); padding: 2px 8px; }
 
